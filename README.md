@@ -7,7 +7,7 @@
  
 ---
  
-### Sobre mim
+### 👋 Sobre mim
  
 Sou engenheiro de software com **5+ anos** construindo sistemas **ERP e SaaS B2B** em produção. Meu foco é backend com **Node.js, NestJS e TypeScript**, e também desenvolvo interfaces com **React** e **Vue.js**.
  
@@ -58,12 +58,18 @@ No dia a dia, trabalho com:
  
 | Projeto | O que é | Stack |
 |---|---|---|
-| **[Agenda SaaS — API](https://github.com/RobsonGodoy/NOME-DO-REPO-API)** | SaaS de agendamento de serviços com horário marcado e cobrança via **Pix** (geração de QR Code e confirmação por webhook) | NestJS · TypeScript · PostgreSQL · Prisma · Docker |
-| **[Agenda SaaS — Web](https://github.com/RobsonGodoy/NOME-DO-REPO-WEB)** | Painel do prestador e página de agendamento do cliente final | React · TypeScript · React Query |
+| **[Agenda de Compromissos](https://github.com/RobsonGodoy/agenda-compromissos)** | Aplicação fullstack de agenda de compromissos, com backend e frontend no mesmo repositório | Node.js · TypeScript · React |
 | **[PaginaCorretorDeImoveis](https://github.com/RobsonGodoy/PaginaCorretorDeImoveis)** | Painel para corretores gerenciarem seus empreendimentos (CRUD completo) | TypeScript |
  
 ---
  
+### 💼 Experiência
+ 
+- **Faktory** · 2026–atual — ERP SaaS: módulos financeiros, Pix, boletos, Open Finance e multi-tenant
+- **ZNAP Technology** · 2024–2025 — Projetos para Sonova, ATMO, Reag (SAP), Venturus e Nissin
+- **OffStudio** · 2021–2023 — ERP com React
+ 
+---
  
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=RobsonGodoy&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="160">
