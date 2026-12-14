@@ -63,14 +63,6 @@ No dia a dia, trabalho com:
  
 ---
  
-### 💼 Experiência
- 
-- **Faktory** · 2026–atual — ERP SaaS: módulos financeiros, Pix, boletos, Open Finance e multi-tenant
-- **ZNAP Technology** · 2024–2025 — Projetos para Sonova, ATMO, Reag (SAP), Venturus e Nissin
-- **OffStudio** · 2021–2023 — ERP com React
- 
----
- 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=RobsonGodoy&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="160">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RobsonGodoy&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="160">
